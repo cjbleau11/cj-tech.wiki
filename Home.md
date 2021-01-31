@@ -2,7 +2,7 @@
 
 
 <h3>Lab 1-1 Network Connectivity Test </h3>
-Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.
+Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.<br>
 * open Command Prompt with cmd.<br> 
 * ipconfig/ipconfig /all gives relevant information on the local machines connection including ipv4/ipv6/subnet mask/default gateway<br>
 * ping sends a ping to the given connection and checks for a relevant response time<br>
