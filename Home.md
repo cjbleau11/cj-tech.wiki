@@ -15,4 +15,8 @@ pings each location one at a time going once further the next time. <br>
 Admin Command Prompt: Windows Key, "cmd" , Right Click, Run as Admin<br>
 Clear Arp Cache:netsh interface ip delete arpcache <br>
 Looking at your correct address, put arp in the wireshark filters to capture arp packets <br>
-Make Sure it is on your correct network before proceeding<br>
+Make Sure it is on your correct network before proceeding<br><br <br>
+<h3>Lab 3-2 ARP Packet Tracer Lab </h3>
+Set Ip Address: Select the computer, then Config tab, then FastEthernet0, put in IP address and default<br>
+Enter Admin mode on CLI: Switch>,  then type enable or Switch (config)#  type exit  <br>
+Mac Address Table from CLI: show mac-address-table <br>
