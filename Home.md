@@ -10,4 +10,5 @@ Open Command Prompt with cmd.<br>
 **Ping** sends a ping to the given connection and checks for a relevant response time<br>
 **Tracert** similar to ping but shows all of the pings and steps the package takes when trying to reach the goal. works similar to suicide runs where it 
 pings each location one at a time going once further the next time. <br>
-**Nslookup** queries the DNS to respond with a domain name and list of relevant ip addresses mapped to that domain. <br>
+**Nslookup** queries the DNS to respond with a domain name and list of relevant ip addresses mapped to that domain. <br> <br <br>
+<h3>Lab 3-1 ARP Observation </h3>
