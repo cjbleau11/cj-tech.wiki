@@ -12,3 +12,7 @@ Open Command Prompt with cmd.<br>
 pings each location one at a time going once further the next time. <br>
 **Nslookup** queries the DNS to respond with a domain name and list of relevant ip addresses mapped to that domain. <br> <br <br>
 <h3>Lab 3-1 ARP Observation </h3>
+Admin Command Prompt: Windows Key, "cmd" , Right Click, Run as Admin<br>
+Clear Arp Cache:netsh interface ip delete arpcache <br>
+Looking at your correct address, put arp in the wireshark filters to capture arp packets <br>
+Make Sure it is on your correct network before proceeding<br>
