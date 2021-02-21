@@ -23,4 +23,4 @@ Mac Address Table from CLI: show mac-address-table <br><br <br>
 <h3>Lab 4-1 Simple Routing Lab </h3>
 Set Gateway Address: Select the computer, then Config, settings, make sure its on static then enter the gateway in the IPV4 field.<br>
 Set IP/Subnet Mask: open the switch interface, and click config. Then click on the FastEthernet you want to work with, then fill out the IP configuration field <br>
-Enter Simulation: Click Simulation on the bottom right. IT is important to remember to set this mode to only show ICMP by click show all then edit filters. <br>
+Enter Simulation: Click Simulation on the bottom right. It is important to remember to set this mode to only show ICMP by click show all then edit filters. <br>
