@@ -19,4 +19,8 @@ Make Sure it is on your correct network before proceeding<br><br <br>
 <h3>Lab 3-2 ARP Packet Tracer Lab </h3>
 Set Ip Address: Select the computer, then Config tab, then FastEthernet0, put in IP address and default<br>
 Enter Admin mode on CLI: Switch>,  then type enable or Switch (config)#  type exit  <br>
-Mac Address Table from CLI: show mac-address-table <br>
+Mac Address Table from CLI: show mac-address-table <br><br <br>
+<h3>Lab 4-1 Simple Routing Lab </h3>
+Set Gateway Address: Select the computer, then Config, settings, make sure its on static then enter the gateway in the IPV4 field.<br>
+Set IP/Subnet Mask: open the switch interface, and click config. Then click on the FastEthernet you want to work with, then fill out the IP configuration field <br>
+Enter Simulation: Click Simulation on the bottom right. IT is important to remember to set this mode to only show ICMP by click show all then edit filters. <br>
