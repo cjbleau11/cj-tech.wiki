@@ -24,3 +24,22 @@ Mac Address Table from CLI: show mac-address-table <br><br <br>
 Set Gateway Address: Select the computer, then Config, settings, make sure its on static then enter the gateway in the IPV4 field.<br>
 Set IP/Subnet Mask: open the switch interface, and click config. Then click on the FastEthernet you want to work with, then fill out the IP configuration field <br>
 Enter Simulation: Click Simulation on the bottom right. It is important to remember to set this mode to only show ICMP by click show all then edit filters. <br>
+<br><br <br>
+<h3>Lab 5-1 Simple Routing Lab </h3>
+Basic decimal to binary conversion tests and converting subnets to slash notations
+Convert decimal to binary: each 0/1 is a power of two, add the highest power of two less than the number repeatedly till it is equivelant.<br>
+Network Id/Host ID:The first portion of an ip address is the network id and the unique identifier is the host id. <br>
+Subnet Id's: The subnet id is based on the relevant amount of bits needed for a subnet, the amount of 1's in the subnet is represented in slash notation.<br>
+
+<h3>Lab 5-2  Subnetting Charts </h3>
+Creating 6 subnets from a given starting address. 
+steps: First, figure out the slash notation, then lay out the subnet addresses, and the rest line up easy <br>
+how to find broadcast address:The last address of a subnet is the broadcast address. <br>
+The range of useable addresses, is the subnet address to the broadcast address. All ips inbetween are usable.<br>
+
+<h3>Lab 6-1 Simple Subnet Design  </h3>
+another subnetting practice <br>
+If you must support X equal-sized subnets, how many bits do you need in your subnet ID? round x up to the next highest power of two, and thats how far you move on the vlsm chart. <br>
+
+<h3>Lab 6-2 Subnetting in Packet Tracer  </h3>
+Using the subnets we made in the previous assignment, apply them to a functional network on packet tracer and show that they can ping each other across a router. 
