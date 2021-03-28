@@ -42,4 +42,12 @@ another subnetting practice <br>
 If you must support X equal-sized subnets, how many bits do you need in your subnet ID? round x up to the next highest power of two, and thats how far you move on the vlsm chart. <br>
 
 <h3>Lab 6-2 Subnetting in Packet Tracer  </h3>
-Using the subnets we made in the previous assignment, apply them to a functional network on packet tracer and show that they can ping each other across a router. 
+Using the subnets we made in the previous assignment, apply them to a functional network on packet tracer and show that they can ping each other across a router. <br><br><br>
+
+<h3>Lab 7-1 Tracing Routes  </h3>
+The point of this lab was to show how packets route through networks that are on different continents and over a longer distance.<br><br><br>
+
+<h3>Lab 9-1 Tracing Routes  </h3>
+The point of this lab was to connect pcs on 3 network segments by using static networking.<br>
+to turn on config mode on a router use "enable" <br>
+then "config terminal"<br><br><br>
