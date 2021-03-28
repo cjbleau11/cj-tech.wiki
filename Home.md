@@ -50,4 +50,5 @@ The point of this lab was to show how packets route through networks that are on
 <h3>Lab 9-1 Tracing Routes  </h3>
 The point of this lab was to connect pcs on 3 network segments by using static networking.<br>
 to turn on config mode on a router use "enable" <br>
-then "config terminal"<br><br><br>
+then "config terminal"<br>
+Router(config)# ip route destination_network_# [subnet_mask] IP_address_of_next_hop_neighbor <br><br>
