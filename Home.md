@@ -52,3 +52,22 @@ The point of this lab was to connect pcs on 3 network segments by using static n
 to turn on config mode on a router use "enable" <br>
 then "config terminal"<br>
 Router(config)# ip route destination_network_# [subnet_mask] IP_address_of_next_hop_neighbor <br><br>
+
+
+<h3>Lab 10-1 Tracing Routes  </h3>
+Enable RIPv2 - 1.) router rip 2.) version 2.<br>
+Any of the networks that want to be shown on the routing table.<br>
+to advertise a network write "network *ip*"<br>
+After capturing find a packet, click the info box and then click inbound pdu to get the deatails table<br><br>
+
+<h3>Lab 10-2 RIP Routing</h3>
+to show routes in a routers routing table type: show ip route<br>
+<br><br>
+
+<h3>Lab 11-1  VLANs in Packet Tracer Part 1  </h3>
+To add a vlan, go to config/vlan database, enter a name and number and hit add <br>
+For access port, go to a FastEthernet0/x and change it to the wanted VLAN<br>
+To configure a trunk port on a switch, add the vlans you want under a GigabitEthernet, then connect them to the other switches.<br><br>
+
+<h3>Lab 11-2  VLANs in Packet Tracer Part 2  </h3>
+For devices on different VLANs to connect to each other they need to be connected to a router, and set to nonegotiate and add a native trunk port<br><br>
